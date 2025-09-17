@@ -17,4 +17,4 @@ This organization serves as the central repository hub for:
 - Assignment templates and solutions
 - Documentation and guides
 
-Students and instructors can find all relevant materials organized across different repositories within this organization.
+You will find all relevant materials organized across different repositories within this organization. Please keep in mind, that most of this repositories will be public. Thus, whatever you push to them will be available to the public!
